@@ -15,6 +15,7 @@
   "author": "Equipo dinamita CH58",
   "license": "ISC",
   "dependencies": {
+    "axios": "^1.11.0",
     "bootstrap": "^5.3.7"
   }
 }
